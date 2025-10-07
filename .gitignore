@@ -1,0 +1,29 @@
+# Archivos ejecutables
+*.exe
+*.msi
+*.dmg
+*.pkg
+
+# Archivos temporales
+*.tmp
+*.temp
+*~
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Dependencias
+node_modules/
+venv/
+__pycache__/
+*.pyc
